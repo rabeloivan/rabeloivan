@@ -41,6 +41,7 @@ python3 ~/claudenette/install.py
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat&logo=apple&logoColor=white)
 ![Make](https://img.shields.io/badge/Make-427819?style=flat&logo=gnu&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
 
 ## Contact
 
