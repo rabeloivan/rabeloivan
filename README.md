@@ -44,6 +44,5 @@ python3 ~/claudenette/install.py
 
 ## Contact
 
-<!-- Add your LinkedIn or another contact link here, e.g.: -->
-<!-- [LinkedIn](https://www.linkedin.com/in/your-profile) -->
-42 intra: `irabelo`
+- LinkedIn: [Ivan Rabelo](https://www.linkedin.com/in/ivan-rabelo-03448b31a/)
+- 42 intra: `irabelo`
