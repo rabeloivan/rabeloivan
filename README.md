@@ -1,0 +1,48 @@
+# Hi, I'm Ivan
+
+Student at **42 Lisboa**, learning low-level programming in C and building tools
+that make the 42 journey a little easier.
+
+- Currently working through the 42 Common Core
+- Building [**Claudenette**](https://github.com/rabeloivan/claudenette), a local tester for 42 projects
+- Based in Lisbon
+
+## Featured project
+
+### [Claudenette](https://github.com/rabeloivan/claudenette)
+
+A local tester for 42 Piscine and Common Core projects. Run it inside your project
+directory and it checks what the Moulinette would look at: norminette, forbidden
+functions, the files you turn in, and how your code behaves, including edge cases,
+NULL pointers, failed allocations and memory leaks.
+
+![Claudenette --compact on a get_next_line submission](https://raw.githubusercontent.com/rabeloivan/claudenette/main/assets/compact-get-next-line.png)
+
+```bash
+git clone https://github.com/rabeloivan/claudenette.git ~/claudenette
+python3 ~/claudenette/install.py
+```
+
+## 42 projects
+
+| Project | What it covers | Language |
+|---|---|---|
+| [libft](https://github.com/rabeloivan/libft) | Reimplemented libc functions, string utilities and linked lists, built as a static library | C |
+| [ft_printf](https://github.com/rabeloivan/ft_printf) | A reimplementation of `printf()` using variadic functions | C |
+| [get_next_line](https://github.com/rabeloivan/get_next_line) | Reading a file descriptor line by line with static variables, multiple fds in the bonus | C |
+| [42-piscine-reloaded](https://github.com/rabeloivan/42-piscine-reloaded) | Review exercises on pointers, memory allocation, Makefiles and file reading | C, Shell |
+
+## Tools
+
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Make](https://img.shields.io/badge/Make-427819?style=flat&logo=gnu&logoColor=white)
+
+## Contact
+
+<!-- Add your LinkedIn or another contact link here, e.g.: -->
+<!-- [LinkedIn](https://www.linkedin.com/in/your-profile) -->
+42 intra: `irabelo`
