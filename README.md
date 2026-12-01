@@ -45,5 +45,5 @@ python3 ~/claudenette/install.py
 
 ## Contact
 
-- LinkedIn: [Ivan Rabelo](https://www.linkedin.com/in/ivan-rabelo-03448b31a/)
+- LinkedIn: [Ivan Rabelo](https://www.linkedin.com/in/rabeloivan/)
 - 42 intra: `irabelo`
