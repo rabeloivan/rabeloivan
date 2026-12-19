@@ -1,6 +1,6 @@
 # Hi, I'm Ivan
 
-I'm a software development student at **42 Lisboa**, where I learn by building practical projects and solving problems.
+I'm a software development student at **42 Lisboa**, currently working through the Common Core, where I learn by building practical projects and solving problems.
 
 C is the language I know best, and I've also worked with Shell, Python, HTML, CSS and JavaScript.
 
