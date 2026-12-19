@@ -1,11 +1,12 @@
 # Hi, I'm Ivan
 
-Student at **42 Lisboa**, learning low-level programming in C and building tools
-that make the 42 journey a little easier.
+I'm a software development student at **42 Lisboa**, where I learn by building practical projects and solving problems.
 
-- Currently working through the 42 Common Core
-- Building [**Claudenette**](https://github.com/rabeloivan/claudenette), a local tester for 42 projects
-- Based in Lisbon
+C is the language I know best, and I've also worked with Shell, Python, HTML, CSS and JavaScript.
+
+Outside the curriculum, I'm working on [**Claudenette**](https://github.com/rabeloivan/claudenette), an unofficial tester for 42 Piscine and Common Core projects, developed with the help of AI tools. It has been a way for me to explore tools such as Claude Code and Codex, including skills, plugins and MCP integrations.
+
+I like learning by doing, trying new things and taking on challenges that push me to improve.
 
 ## Featured project
 
