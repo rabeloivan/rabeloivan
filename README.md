@@ -26,7 +26,7 @@ python3 ~/claudenette/install.py
 | Project | What it does |
 |---|---|
 | [42 Toolkit](https://github.com/rabeloivan/42-toolkit) | VS Code extension for 42 students: norminette, flake8 and mypy errors in your code, a function line counter, the 42 header and color themes |
-| [42 Pace](https://github.com/rabeloivan/42-widget) | App and widget for iPhone and Mac that shows how many days are left until your milestone deadline |
+| [42 Widget](https://github.com/rabeloivan/42-widget) | App and widget for iPhone and Mac that shows 42 students their milestone deadline, campus hours, evaluations, events and marks at a glance |
 | [local-compact](https://github.com/rabeloivan/local-compact) | Claude Code plugin that makes room in a long conversation without calling a model |
 | [docs-guard](https://github.com/rabeloivan/docs-guard) | Claude Code plugin that keeps a project's documents up to date with its code |
 
